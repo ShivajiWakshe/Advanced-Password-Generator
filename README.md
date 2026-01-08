@@ -4,8 +4,7 @@ A modern Advanced Password Generator built using HTML5, CSS3, and JavaScript, de
 
 🚀 Live Demo
 
-👉 https://shivajiwakshe.github.io/Advanced-Password-Generator/
-
+👉 https://github.com/ShivajiWakshe/Advanced-Password-Generator
 ✨ Features
 
 🔹 Manual Password Input – Type your own password securely
